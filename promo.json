@@ -2,10 +2,10 @@
   "apps": [
  
     {
-      "name": "Pizza Delivery Sim OL",
-      "packageName": "com.delivery.pidzaa.rydx",
-      "targetAsin": "B0GJ3BDYQ5",
-      "storeUrl": "https://www.amazon.com/Pizza-Delivery-Simulator-Food-Bike/dp/B0GJ3BDYQ5",
+      "name": "Pizza Delivery Argon",
+      "packageName": "com.food.delivery.pizza.argon",
+      "targetAsin": "B0H8PSX8PH",
+      "storeUrl": "https://www.amazon.com/Delivery-Boy-Bike-Wheelie-Pizza/dp/B0H8PSX8PH",
       "rewardedVideoURL": "https://files.catbox.moe/x6mgat.mp4"
     },
   
